@@ -4,7 +4,7 @@ Welcome to our collaborative project space where **Charlotte** and **Jan** build
 
 ## 📊 Case Studies
 
-Explore our diverse case studies, each offering unique insights and implications. This is still a work in progress!
+This is a historical project snapshot. The unfinished case-study sections below record earlier plans; they do not indicate an active delivery roadmap.
 
 ### 💼 Government Expenses
 
@@ -106,7 +106,7 @@ A comprehensive examination of demographic shifts and trends within the European
 #### Conclusion
 ...
 
-[🔗 View Demographics Report](https://link-to-demographics-report)
+Demographics report: no public report link is available; the original placeholder has been removed.
 
 ### 💔 Divorce Rate
 
@@ -122,7 +122,7 @@ Studying the changing patterns of divorce rates across the EU, and the underlyin
 #### Conclusion
 ...
 
-[🔗 View Divorce Rate Report](https://link-to-divorce-rate-report)
+Divorce Rate report: no public report link is available; the original placeholder has been removed.
 
 ## 🚀 Getting Started
 
@@ -146,11 +146,9 @@ Given that Row-Level-Security (RLS) and Object-Level-Security (OLS) primarily co
 
 ### 📦 Automation with Power BI Deployment Pipelines
 
-Automation is achieved using Power BI
+**Historical deployment plan — status clarified 2026-12-04:** The following Power BI Deployment Pipeline workflow was an intended design, not evidence of an implemented or currently operating deployment:
 
- Deployment Pipelines:
+- **DEV Workspace**: The plan was to restrict developers to DEV and promote uploaded content through TEST, PROD, and DEPLOYMENT.
+- **Approval Workflow**: Approval steps after quality checks were planned; their implementation is not established by this README.
 
-- **DEV Workspace**: Developers have access only to the DEV workspace. Uploading data to DEV triggers a pipeline that automatically pushes the data through TEST, PROD, and DEPLOYMENT environments.
-- **Approval Workflow**: Once the pipeline is functional, approval steps will be implemented to ensure that each stage is reached only after passing quality checks.
-
-This workflow helps us maintain data security and integrity while ensuring a seamless development and deployment process.
+This historical plan is retained for context; it is not a claim of verified deployment automation or security.
